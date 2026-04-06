@@ -4,8 +4,8 @@ from dotenv import load_dotenv
 # Load environment variables from a .env file
 load_dotenv()
 
-MISTRAL_API_KEY = os.getenv("MISTRAL_API_KEY", "xiz43FGFCTQpa24oGr1uK1xlQfoH7bfe")
-MP_API_KEY = os.getenv("MP_API_KEY", "lncYWOxerLvH4mPmYDQ9PXdQgHd3xGtP")
+MISTRAL_API_KEY = os.getenv("MISTRAL_API_KEY", "")
+MP_API_KEY = os.getenv("MP_API_KEY", "")
 
 if not MISTRAL_API_KEY:
     raise ValueError("Missing MISTRAL_API_KEY. Please check your .env file.")
