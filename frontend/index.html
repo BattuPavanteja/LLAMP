@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrystaCore - Lattice AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-icon"><i class="fa-solid fa-atom"></i></div>
+                <div class="logo-text">
+                    <h2>CrystaCore</h2>
+                    <span>LATTICE AI</span>
+                </div>
+            </div>
+
+            <button class="new-analysis-btn" onclick="location.reload()">
+                <i class="fa-solid fa-plus"></i> New Analysis
+            </button>
+
+            <div class="recent-list">
+                <h3>RECENT</h3>
+                <ul>
+                    <li><i class="fa-regular fa-comment"></i> What are the lattice parameters...</li>
+                    <li><i class="fa-regular fa-comment"></i> Silicon Bandgap Analysis</li>
+                    <li><i class="fa-regular fa-comment"></i> GaN Elastic Constants</li>
+                    <li><i class="fa-regular fa-comment"></i> Perovskite Formation Energy</li>
+                    <li><i class="fa-regular fa-comment"></i> Rutile TiO₂ Properties</li>
+                </ul>
+            </div>
+
+            <div class="sidebar-footer">
+                <div class="agent-info">
+                    <div class="agent-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <div class="agent-details">
+                        <span class="agent-name">CrystaCore v2 • PBE+U</span>
+                        <span class="agent-tech">PyTorch • LangChain</span>
+                    </div>
+                    <div class="status-indicator"></div>
+                </div>
+                <div class="user-row">
+                    <i class="fa-regular fa-user"></i> research@institute.edu
+                </div>
+                <div class="sign-out-row">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i> Sign out
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-nav">
+                <button class="toggle-sidebar"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="agent-badge">
+                    <span class="status-dot"></span> CRYSTACORE AGENT <span class="version">v2.1.0</span>
+                </div>
+            </header>
+
+            <div id="chat-container">
+                <div id="welcome-screen" class="welcome-screen">
+                    <div class="mip-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> MATERIALS INTELLIGENCE PLATFORM</div>
+                    <h1 class="main-title">Query the <span class="gradient-text">Crystal Database</span></h1>
+                    <p class="subtitle">Ask questions about bandgaps, elastic constants, lattice parameters,<br>formation energies, and more — powered by DFT, PyTorch, and the<br>Materials Project API.</p>
+                </div>
+
+                <div id="chat-history"></div>
+            </div>
+
+            <div class="input-area">
+                <div class="keyboard-hints">
+                    Press <kbd>Enter</kbd> to send &nbsp;•&nbsp; <kbd>Shift+Enter</kbd> for new line
+                </div>
+                <div class="input-wrapper">
+                    <textarea id="user-input" rows="1" placeholder="Ask about crystal properties, bandgaps, elastic constants..."></textarea>
+                    <button id="send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+                <div class="footer-note">
+                    CrystaCore can make mistakes. Verify critical material data against primary literature.
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
